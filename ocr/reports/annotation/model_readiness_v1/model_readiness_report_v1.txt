@@ -1,0 +1,37 @@
+OCR MODEL READINESS REPORT V1
+=================================================================
+
+SPLIT COUNTS
+train: 484 rows
+  Documents: ['2061828225', '503116473+-6473', '507484246']
+validation: 114 rows
+  Documents: ['96052028']
+test: 151 rows
+  Documents: ['ti31149327_9330']
+
+DATASET TOTALS
+Total rows: 749
+Unique document/line keys: 749
+Readable crop images: 749
+Unique characters: 78
+Total character instances: 5782
+
+LABEL LENGTHS
+Minimum: 1
+Median: 5
+Maximum: 91
+Mean: 7.72
+
+CROP DIMENSIONS
+Width min/median/max: 4/40/568
+Height min/median/max: 4/9/18
+
+VALIDATION ERRORS
+None
+
+WARNINGS
+None
+
+NOTE
+This audit checks data structure and image readability.
+It does not prove that every transcription is correct.

@@ -1,0 +1,4 @@
+﻿document_id,ocr_line_id,old_ground_truth_text,new_ground_truth_text,reason
+2061828225,Page1_Block1_l1,I D E N T I A L,IDENTIAL,Removed decorative intra-word letter spacing
+2061828225,Page1_Block2_l1,C O N F,CONF,Removed decorative intra-word letter spacing
+2061828225,Page1_Block6_l1,N T I A L,NTIAL,Removed decorative intra-word letter spacing

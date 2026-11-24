@@ -1,0 +1,30 @@
+OCR CORRECTED DATASET V4 REPORT
+============================================================
+
+SOURCE
+D:\OCR_Internship\ocr\data\annotations\ocr_validation\v3\consolidated_annotations_v3.csv
+
+CORRECTIONS
+Page1_Block1_l1: I D E N T I A L -> IDENTIAL
+Page1_Block2_l1: C O N F -> CONF
+Page1_Block6_l1: N T I A L -> NTIAL
+
+DATASET COUNTS
+Total annotations: 937
+Clean crop images: 749
+
+DOCUMENT-LEVEL SPLITS
+Training: 484
+Validation: 114
+Testing: 151
+
+VALIDATION
+All three corrections verified: PASS
+Original v3 files preserved: YES
+Crop image count verified: PASS
+Missing crop images: 0
+Document split assignment preserved: YES
+
+NOTE
+Crop pixels and bounding boxes were not modified.
+Only the three specified ground-truth labels were corrected.
